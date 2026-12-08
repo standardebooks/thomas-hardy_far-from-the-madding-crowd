@@ -32,24 +32,24 @@
 		<dc:title id="title">Far from the Madding Crowd</dc:title>
 		<meta property="file-as" refines="#title">Far from the Madding Crowd</meta>
 		<dc:subject id="subject-1">Didactic fiction</dc:subject>
-		<dc:subject id="subject-2">Love stories</dc:subject>
-		<dc:subject id="subject-3">Triangles (Interpersonal relations)--Fiction</dc:subject>
-		<dc:subject id="subject-4">Pastoral fiction</dc:subject>
-		<dc:subject id="subject-5">Farm life--Fiction</dc:subject>
-		<dc:subject id="subject-6">Women farmers--Fiction</dc:subject>
-		<dc:subject id="subject-7">Wessex (England)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85037714</meta>
+		<dc:subject id="subject-2">Love stories</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Triangles (Interpersonal relations)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008112615</meta>
+		<dc:subject id="subject-4">Pastoral fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85098569</meta>
+		<dc:subject id="subject-5">Farm life--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008103545</meta>
+		<dc:subject id="subject-6">Women farmers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008113492</meta>
+		<dc:subject id="subject-7">Wessex (England)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008113649</meta>
 		<meta property="schema:genre">Fiction</meta>
